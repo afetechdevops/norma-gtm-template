@@ -2,5 +2,5 @@ homepage: "https://norma.technology"
 documentation: "https://github.com/afetechdevops/norma-gtm-template#readme"
 versions:
   # sha = commit of the PUBLIC template repository that holds this template.tpl
-  - sha: b725e8c5c5394db447789fd42dd41530df0db937
+  - sha: 7f46297341bdbb95e23d8ecced605aac665966c7
     changeNotes: Initial release.
